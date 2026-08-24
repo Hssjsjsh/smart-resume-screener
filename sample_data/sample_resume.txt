@@ -1,0 +1,17 @@
+Ananya Rao
+ananya.rao@email.com
+9876543210
+
+Summary:
+Software engineer with 3 years of experience building backend services and APIs.
+
+Skills: Python, FastAPI, Django, SQL, PostgreSQL, Docker, AWS, Git, REST API, Machine Learning, Pandas, NumPy
+
+Education:
+B.Tech in Computer Science, VIT Vellore, 2023
+
+Experience:
+Backend Developer, TechCorp (2023-2026)
+- Built REST APIs using FastAPI and PostgreSQL
+- Deployed services on AWS using Docker
+- Worked with pandas and scikit-learn for internal data analysis tools
